@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P049
+Title: The Seven Equilibria at 45◦ Analytic supplement The large-gap sum in the three-scale prime estimate Companion to
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 42a4f8a5e63fc8a34455f96c5d68fcc7d1f058e864a045ad968d577750c1b235
+Published To GitHub: 2026-12-11T22:55:37.977Z
+
+Proved Theorem List:
+  1. p049_semiprime_triangle
+  2. p049_fermat_reconstruction
+  3. p049_prime_square_mod_24
+  4. p049_nine_dvd_ten_pow_sub_one
+  5. p049_master_synthesis
