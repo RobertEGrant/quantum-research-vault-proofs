@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P233
+Title: Recursive Codex: Harmonic Looping through √3 and Unity
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: b856d2aff7ac117f9fccaa9728f38648663478c7c6317e123793bddf4588114f
+Published To GitHub: 2026-12-11T22:46:21.418Z
+
+Proved Theorem List:
+  1. p233_forty_five_norm_doubling
+  2. p233_hex_shell_recurrence
+  3. p233_platonic_euler_characteristic
+  4. p233_conic_hyperbola_invariant
+  5. p233_master_synthesis
