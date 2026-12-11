@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P033
+Title: The Reciprocal Harmonic Plane A characterization by the rectangular hyperbola and orthogonality
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 695ece668f8ba6e192fa0c9670badceaddd304a4ef601c2f3af96a4fdb3282c1
+Published To GitHub: 2026-12-11T23:03:39.682Z
+
+Proved Theorem List:
+  1. p033_forty_five_norm_doubling
+  2. p033_hex_shell_recurrence
+  3. p033_platonic_euler_characteristic
+  4. p033_conic_hyperbola_invariant
+  5. p033_master_synthesis
