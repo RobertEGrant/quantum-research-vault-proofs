@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P048
+Title: The Pythagorean Grant Generalization: The Crossover Scale, the Dimensional Ladder, and a Unit-Free Invariant for Uniform Polytopes
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 4992a790d0243638f372448120463c5298080af3cb29d960d705601bc5f93e9a
+Published To GitHub: 2026-12-11T22:17:13.148Z
+
+Proved Theorem List:
+  1. p048_forty_five_norm_doubling
+  2. p048_hex_shell_recurrence
+  3. p048_platonic_euler_characteristic
+  4. p048_conic_hyperbola_invariant
+  5. p048_master_synthesis
