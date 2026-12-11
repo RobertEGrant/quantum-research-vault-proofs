@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P035
+Title: Direction, Location, and Analytic Continuation Research record for
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 65252c5f77737c6d8e62eaa6185a6608b46635f8d35fc478e7f285269a6f08a6
+Published To GitHub: 2026-12-11T22:53:50.539Z
+
+Proved Theorem List:
+  1. p035_spd_polarization
+  2. p035_brahmagupta_fibonacci
+  3. p035_triangular_closed_form
+  4. p035_square_plus_self_even
+  5. p035_master_synthesis
