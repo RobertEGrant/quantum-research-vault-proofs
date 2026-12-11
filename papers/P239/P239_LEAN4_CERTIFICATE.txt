@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P239
+Title: Arithmetic Symmetry and the Digital Root-9 Invariant as Constraint
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: eba50133e65bd7bfef2c46daf3931f161561249560436b896aa436b42c18242d
+Published To GitHub: 2026-12-11T23:07:09.786Z
+
+Proved Theorem List:
+  1. p239_semiprime_triangle
+  2. p239_fermat_reconstruction
+  3. p239_prime_square_mod_24
+  4. p239_nine_dvd_ten_pow_sub_one
+  5. p239_master_synthesis
