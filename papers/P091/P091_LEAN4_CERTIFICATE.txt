@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P091
+Title: The Reciprocal-Polarity Scaling Law: A Conditional Mathematical Framework for Physical Scales
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: c8db1f6781a6a455be201fc3ba48d77e9c8d4f2a4247a04e3edff7111af8a219
+Published To GitHub: 2026-12-11T22:31:28.877Z
+
+Proved Theorem List:
+  1. p091_forty_five_norm_doubling
+  2. p091_hex_shell_recurrence
+  3. p091_platonic_euler_characteristic
+  4. p091_conic_hyperbola_invariant
+  5. p091_master_synthesis
