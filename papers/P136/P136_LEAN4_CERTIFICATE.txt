@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P136
+Title: The Global Eulerian Collapse Series Infinite Prime-Power Globalization of Harmonic Collapse and the Reciprocal Equilibrium at One-Half September 2026
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: de1794a139ab1e41e41d1bc1a086da55f4c1cb92a525eaeb0c280ba3a83bf5df
+Published To GitHub: 2026-12-11T22:40:18.749Z
+
+Proved Theorem List:
+  1. p136_semiprime_triangle
+  2. p136_fermat_reconstruction
+  3. p136_prime_square_mod_24
+  4. p136_nine_dvd_ten_pow_sub_one
+  5. p136_master_synthesis
