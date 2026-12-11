@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P057
+Title: Prime factors in the critical-line sum Research note for
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 90ce08d609898c6527cd3b0e6c0e03f63c01924b1b508b571e846abb70bd9631
+Published To GitHub: 2026-12-11T22:58:16.924Z
+
+Proved Theorem List:
+  1. p057_abel_grandi_orthogonal
+  2. p057_critical_line_fixed_point
+  3. p057_am_gm_defect_nonneg
+  4. p057_grandi_energy_zero_iff
+  5. p057_master_synthesis
