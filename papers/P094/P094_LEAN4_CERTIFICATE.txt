@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P094
+Title: The Right-Triangle Geometry of the Quasi-Riemann Comparison Orthogonal coefficient decomposition along the parameter line from 11/12 to Bnew
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 572db46b0b920859baec8901fa115475935143a1dc71c6a7b3447732707f3d4e
+Published To GitHub: 2026-12-11T22:27:55.821Z
+
+Proved Theorem List:
+  1. p094_abel_grandi_orthogonal
+  2. p094_critical_line_fixed_point
+  3. p094_am_gm_defect_nonneg
+  4. p094_grandi_energy_zero_iff
+  5. p094_master_synthesis
