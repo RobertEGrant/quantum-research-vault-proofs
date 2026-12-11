@@ -1,0 +1,18 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P126
+Title: REG T Light Cone Geometry and Harmonic Collapse An Arithmetic Tree Sum Product Difference Field Theory of Light Cone Kinematics
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 6
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 30ea67d4eefcf8c40f6aa7348c3ab74f35d90340a0af826dc18a2b07aa815bb1
+Published To GitHub: 2026-12-11T21:41:23.234Z
+
+Proved Theorem List:
+  1. light_cone_dispersion_identity
+  2. null_light_cone_iff
+  3. rest_frame_harmonic_collapse
+  4. light_cone_scaling_covariance
+  5. light_cone_inverse_map
+  6. p126_master_synthesis
