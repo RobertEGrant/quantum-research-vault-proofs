@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P024
+Title: THE ABEL–GRANDI–ZETA SYNTHESIS / DRAFT THEOREM Coprime AM–GM sums and the nontrivial zeta zeros
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 8bb79d47a3fb341d3b480efaa4f92899f02a933cc50a8e631d030251e957858a
+Published To GitHub: 2026-12-11T22:44:15.444Z
+
+Proved Theorem List:
+  1. p024_abel_grandi_orthogonal
+  2. p024_critical_line_fixed_point
+  3. p024_am_gm_defect_nonneg
+  4. p024_grandi_energy_zero_iff
+  5. p024_master_synthesis
