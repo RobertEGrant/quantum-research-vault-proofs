@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P236
+Title: Spectral Mapping Between QPM and the Riemann Zeta Function
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 1324a52c6686f2177d1c07b6a20effb10abc860692ccee6d00a560a22e27dbd9
+Published To GitHub: 2026-12-11T22:52:09.917Z
+
+Proved Theorem List:
+  1. p236_abel_grandi_orthogonal
+  2. p236_critical_line_fixed_point
+  3. p236_am_gm_defect_nonneg
+  4. p236_grandi_energy_zero_iff
+  5. p236_master_synthesis
