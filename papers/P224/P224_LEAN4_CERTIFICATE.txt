@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P224
+Title: Prime Distribution as Geometric Ratcheting
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: e25c860b18e198275c0820886bfda6c84badcb7034e7922ac8319c87f31f0c5e
+Published To GitHub: 2026-12-11T22:37:29.608Z
+
+Proved Theorem List:
+  1. p224_semiprime_triangle
+  2. p224_fermat_reconstruction
+  3. p224_prime_square_mod_24
+  4. p224_nine_dvd_ten_pow_sub_one
+  5. p224_master_synthesis
