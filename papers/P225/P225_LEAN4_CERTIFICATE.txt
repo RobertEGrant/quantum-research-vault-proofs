@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P225
+Title: Eulerian Decay and the Pythagorean Meta-Triangle: A Geometric Origin of Prime Oscillation
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 467c389bb787e978afaab6f38fc6b721ec5a7aad24802e0a87f18c708c11ce0f
+Published To GitHub: 2026-12-11T22:40:52.230Z
+
+Proved Theorem List:
+  1. p225_semiprime_triangle
+  2. p225_fermat_reconstruction
+  3. p225_prime_square_mod_24
+  4. p225_nine_dvd_ten_pow_sub_one
+  5. p225_master_synthesis
