@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P004
+Title: Decadic Factorization via the Logarithmic–Geometric Split The exact integer correction to the mantissa bridge
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 3e9b82edaf5434660a415de3ab37480825b121e1700f63d5e23ec5b8e8f6c9c1
+Published To GitHub: 2026-12-11T22:41:51.887Z
+
+Proved Theorem List:
+  1. factor_right_triangle_identity
+  2. exact_integer_mantissa_correction
+  3. zero_correction_perfect_square
+  4. factor_reconstruction_from_correction
+  5. p004_master_synthesis
