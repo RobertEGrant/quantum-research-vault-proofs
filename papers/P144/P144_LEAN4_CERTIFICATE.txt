@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P144
+Title: The Harmonic-Collapse / Zeta Antiresonance Bridge Corrected global-response and off-axis separation Corrected research version - August 2026
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 72bc7de4f34a262f8ba2ecdb199494803212e8b2a62e3e6987c6b8bd32715b0e
+Published To GitHub: 2026-12-11T22:51:19.720Z
+
+Proved Theorem List:
+  1. p144_abel_grandi_orthogonal
+  2. p144_critical_line_fixed_point
+  3. p144_am_gm_defect_nonneg
+  4. p144_grandi_energy_zero_iff
+  5. p144_master_synthesis
