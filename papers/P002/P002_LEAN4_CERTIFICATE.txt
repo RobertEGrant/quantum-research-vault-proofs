@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P002
+Title: RG Mantissa Log and the 5:12:13 Stern–Brocot Ratchet A theorem on bounds for the logarithmic mean and a search for its factors
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 7ca433170be5ee7b496e08a7966d2ec113f5738e9a4158e773f1ecb3d198d244
+Published To GitHub: 2026-12-11T22:38:27.204Z
+
+Proved Theorem List:
+  1. pythagorean_5_12_13
+  2. stern_brocot_mediant_unimodular
+  3. am_gm_semiprime_bound
+  4. ratchet_factor_separation
+  5. p002_master_synthesis
