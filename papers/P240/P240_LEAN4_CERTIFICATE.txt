@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P240
+Title: Standing Wave Theory of Prime Distribution
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 0b133d9a1f4167aa6d67fa5c86c7f03535346acec0cfa2dda36d9fa08381be1e
+Published To GitHub: 2026-12-11T22:52:32.020Z
+
+Proved Theorem List:
+  1. p240_semiprime_triangle
+  2. p240_fermat_reconstruction
+  3. p240_prime_square_mod_24
+  4. p240_nine_dvd_ten_pow_sub_one
+  5. p240_master_synthesis
