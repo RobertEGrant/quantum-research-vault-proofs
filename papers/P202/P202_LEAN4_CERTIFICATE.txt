@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P202
+Title: The {1, √ 2} Basis of Just Intonation: A Geometric Construction Relating Musical Intervals, Isosceles Triangle Tessellations, and the Unit Hyperbola
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: ae9250d3604f8e27ad845bb43ef3b201997a002f374b92da787fdf8355d5d84d
+Published To GitHub: 2026-12-11T22:13:03.965Z
+
+Proved Theorem List:
+  1. p202_forty_five_norm_doubling
+  2. p202_hex_shell_recurrence
+  3. p202_platonic_euler_characteristic
+  4. p202_conic_hyperbola_invariant
+  5. p202_master_synthesis
