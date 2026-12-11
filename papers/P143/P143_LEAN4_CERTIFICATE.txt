@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P143
+Title: Harmonic-Collapse / Zeta Localization - Weil Route Corrected candidate endgame and non-circular proof obligation Corrected research version - August 2026
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 3e60dbc05ecc4289c1b7cac19614b0ccf99623b2b79d9d817deef39536ba071a
+Published To GitHub: 2026-12-11T23:02:39.400Z
+
+Proved Theorem List:
+  1. p143_abel_grandi_orthogonal
+  2. p143_critical_line_fixed_point
+  3. p143_am_gm_defect_nonneg
+  4. p143_grandi_energy_zero_iff
+  5. p143_master_synthesis
