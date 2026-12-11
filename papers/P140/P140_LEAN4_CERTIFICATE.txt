@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P140
+Title: Reciprocal Equilibrium and Medial Geometry in the Completed Zeta Plane September 2026
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 6a9ffb4f41576423bb4ecfa22b29291c0754d55e50f4a6f1afa7e627f7120a00
+Published To GitHub: 2026-12-11T22:33:41.417Z
+
+Proved Theorem List:
+  1. p140_abel_grandi_orthogonal
+  2. p140_critical_line_fixed_point
+  3. p140_am_gm_defect_nonneg
+  4. p140_grandi_energy_zero_iff
+  5. p140_master_synthesis
