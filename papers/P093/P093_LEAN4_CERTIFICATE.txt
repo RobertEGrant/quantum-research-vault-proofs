@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P093
+Title: Reciprocal-Polarity Representation of Complex Scalars
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: d124b60e1c0e3fb897b183a8975a96818c4a8b1e8e7594ccd872a1b211a54855
+Published To GitHub: 2026-12-11T22:42:41.227Z
+
+Proved Theorem List:
+  1. p093_lorentz_boost_composition
+  2. p093_energy_momentum_scaling
+  3. p093_chsh_classical_bound
+  4. p093_inverse_square_scaling
+  5. p093_master_synthesis
