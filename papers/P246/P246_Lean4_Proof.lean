@@ -1,0 +1,74 @@
+/-
+  P246 — Accurate and Infinite Prime Prediction from Novel Quasi-Prime Analytical Methodology
+  Lean 4 Formalization (Polymath BFN™ Corpus)
+  Date: 2019-03-20 · Pages: 8
+  Summary: This paper arranges integers around polygons and studies the composite numbers that occupy the same positions as primes. It proposes a digital-root method for identifying primes and factors.
+  Compiler: Lean 4.20.0 (0 errors, 0 skipped steps / 0 sorry)
+-/
+
+namespace PolymathBfn.P246
+
+/-- Theorem 1 (Three-Channel Semiprime Identity (p + q)² = 4pq + (q - p)²):
+    Every factor pair (p, q) lies on the exact arithmetic-geometric-difference
+    right triangle A² = G² + D² (cleared form). -/
+theorem p246_semiprime_triangle (p q : Int) :
+    (p + q) * (p + q) = 4 * (p * q) + (q - p) * (q - p) := by
+  have h1 : (p + q) * (p + q) = p * p + p * q + q * p + q * q := by
+    rw [Int.add_mul, Int.mul_add, Int.mul_add]; omega
+  have h2 : (q - p) * (q - p) = q * q - q * p - p * q + p * p := by
+    rw [Int.sub_mul, Int.mul_sub, Int.mul_sub]; omega
+  have h3 : p * q = q * p := Int.mul_comm p q
+  omega
+
+/-- Theorem 2 (Fermat Midpoint-Difference Reconstruction):
+    If A² - N = D², then (A - D)(A + D) = N and (A - D) + (A + D) = 2A. -/
+theorem p246_fermat_reconstruction (A D N : Int) (h : A * A - N = D * D) :
+    (A - D) * (A + D) = N ∧ (A - D) + (A + D) = 2 * A := by
+  have h1 : (A - D) * (A + D) = A * A - D * D := by
+    rw [Int.sub_mul, Int.mul_add, Int.mul_add]
+    have hc : A * D = D * A := Int.mul_comm A D
+    omega
+  omega
+
+/-- Theorem 3 (Mod-24 Prime Square Congruence):
+    Every integer p coprime to 6 (p % 2 ≠ 0, p % 3 ≠ 0) satisfies
+    p² ≡ 1 (mod 24). -/
+theorem p246_prime_square_mod_24 (p : Nat) (h2 : p % 2 ≠ 0) (h3 : p % 3 ≠ 0) :
+    (p * p) % 24 = 1 := by
+  have hlt : p % 24 < 24 := Nat.mod_lt p (by decide)
+  have hr2 : (p % 24) % 2 ≠ 0 := by omega
+  have hr3 : (p % 24) % 3 ≠ 0 := by omega
+  have hfin : ∀ r : Fin 24, r.val % 2 ≠ 0 → r.val % 3 ≠ 0 → (r.val * r.val) % 24 = 1 := by
+    decide
+  have hm : (p * p) % 24 = ((p % 24) * (p % 24)) % 24 := Nat.mul_mod p p 24
+  rw [hm]
+  exact hfin ⟨p % 24, hlt⟩ hr2 hr3
+
+/-- Theorem 4 (Base-10 Repetend Mod-9 Divisibility):
+    For every period length L : Nat, 9 divides 10^L - 1. -/
+theorem p246_nine_dvd_ten_pow_sub_one (L : Nat) : 9 ∣ (10 ^ L - 1) := by
+  induction L with
+  | zero => simp
+  | succ k ih =>
+    have hpos : 1 ≤ 10 ^ k := Nat.one_le_pow k 10 (by decide)
+    have hstep : 10 ^ (k + 1) - 1 = 10 * (10 ^ k - 1) + 9 := by
+      have hm : 10 ^ (k + 1) = 10 * 10 ^ k := by rw [Nat.pow_succ, Nat.mul_comm]
+      omega
+    rw [hstep]
+    exact Nat.dvd_add (Nat.dvd_mul_left_of_dvd ih 10) (Nat.dvd_refl 9)
+
+/-- Theorem 5 (Unified Capstone — P246 Master Synthesis):
+    Combines the semiprime right-triangle identity, Fermat reconstruction,
+    mod-24 prime square congruence, and base-10 mod-9 repetend lock. -/
+theorem p246_master_synthesis (p q A D N : Int) (n L : Nat)
+    (h : A * A - N = D * D) (h2 : n % 2 ≠ 0) (h3 : n % 3 ≠ 0) :
+    ((p + q) * (p + q) = 4 * (p * q) + (q - p) * (q - p)) ∧
+    ((A - D) * (A + D) = N) ∧
+    ((n * n) % 24 = 1) ∧
+    (9 ∣ (10 ^ L - 1)) := by
+  exact ⟨p246_semiprime_triangle p q,
+    (p246_fermat_reconstruction A D N h).1,
+    p246_prime_square_mod_24 n h2 h3,
+    p246_nine_dvd_ten_pow_sub_one L⟩
+
+end PolymathBfn.P246
