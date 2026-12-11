@@ -1,0 +1,18 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P142
+Title: The Grant Projection Theorem: Complete Generation of 3D Polyhedral Structure from 2D Harmonic Right Triangles Including Analysis of the 31 Uniform Polyhedra, Harmonic Solids, Grant Polytopes, and the Inner 120-Cell
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 6
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: f24c11f7e83b3bd1e825f134f281b817f61468908dfda9b14a0df7195bfe8b84
+Published To GitHub: 2026-12-11T21:42:29.226Z
+
+Proved Theorem List:
+  1. platonic_solids_euler_closure
+  2. quasiregular_euler_closure
+  3. dual_polyhedron_invariance
+  4. cell120_and_cell600_closure
+  5. triangulated_polyhedron_projection
+  6. p142_master_synthesis
