@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P117
+Title: Arithmetic Tree Research Ledger Native Block Composition Exact Native AT Block Preparation Plateau Subdivision, Analytic Entry, and Phase/Carry Transport Research programme of
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 91dd951c548ab49db79062dc9a64c4508d4691d86b0c514e47dc9934b60f0e78
+Published To GitHub: 2026-12-11T22:52:56.927Z
+
+Proved Theorem List:
+  1. p117_semiprime_triangle
+  2. p117_fermat_reconstruction
+  3. p117_prime_square_mod_24
+  4. p117_nine_dvd_ten_pow_sub_one
+  5. p117_master_synthesis
