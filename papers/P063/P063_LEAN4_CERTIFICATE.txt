@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P063
+Title: A one-sided parity criterion at cube cutoffs Smoothed Möbius sums over the Eisenstein integers Research note for
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 0312131e9ed230e383bc89669c93120f3640c1512fac2854b27049e10f14b65c
+Published To GitHub: 2026-12-11T22:58:46.171Z
+
+Proved Theorem List:
+  1. p063_semiprime_triangle
+  2. p063_fermat_reconstruction
+  3. p063_prime_square_mod_24
+  4. p063_nine_dvd_ten_pow_sub_one
+  5. p063_master_synthesis
