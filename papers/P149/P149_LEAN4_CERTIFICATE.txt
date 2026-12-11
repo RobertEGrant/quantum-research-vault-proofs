@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P149
+Title: What the Zeros Are The State of the Ontology: established identities of the Riemann spectrum, three measured exhibits, and the exact location of the open question
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 489b4fc308b0a8cc2675e7596232d97295eaa6e3566ed27877cb93a7ab4988f5
+Published To GitHub: 2026-12-11T22:38:00.219Z
+
+Proved Theorem List:
+  1. p149_abel_grandi_orthogonal
+  2. p149_critical_line_fixed_point
+  3. p149_am_gm_defect_nonneg
+  4. p149_grandi_energy_zero_iff
+  5. p149_master_synthesis
