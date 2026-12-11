@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P030
+Title: The Inherencies of the Reciprocal Harmonic (Conic) Coordinate System
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: be06899681f619dbe29c75e2c97a6c4c0a5341a8973957020ac5375b4f9b9d4d
+Published To GitHub: 2026-12-11T22:16:42.307Z
+
+Proved Theorem List:
+  1. p030_forty_five_norm_doubling
+  2. p030_hex_shell_recurrence
+  3. p030_platonic_euler_characteristic
+  4. p030_conic_hyperbola_invariant
+  5. p030_master_synthesis
