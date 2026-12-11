@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P027
+Title: AGZ_20_Pairings_400_Comparisons
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: abd51a6b53a57715ee89e70dd8aa8a18d6750b892fd2f6e86345a58ef21c1a71
+Published To GitHub: 2026-12-11T22:48:44.683Z
+
+Proved Theorem List:
+  1. p027_abel_grandi_orthogonal
+  2. p027_critical_line_fixed_point
+  3. p027_am_gm_defect_nonneg
+  4. p027_grandi_energy_zero_iff
+  5. p027_master_synthesis
