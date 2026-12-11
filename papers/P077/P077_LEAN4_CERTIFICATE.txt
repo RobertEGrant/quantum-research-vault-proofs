@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P077
+Title: Seven Equilibria at 45 Degrees Mathematical supplement Mirror equilibrium near a zeta zero A local theorem for the complete theta amplitudes Companion to
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 9c2eae71a6b0d0dfb0699743fd00f1b6d30e1d4b8a4d135e23e7313695fdc711
+Published To GitHub: 2026-12-11T23:03:08.149Z
+
+Proved Theorem List:
+  1. p077_abel_grandi_orthogonal
+  2. p077_critical_line_fixed_point
+  3. p077_am_gm_defect_nonneg
+  4. p077_grandi_energy_zero_iff
+  5. p077_master_synthesis
