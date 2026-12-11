@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P105
+Title: Prime versus Composite Factor Triangles in the HC Throat–Maxwell Model
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 662619f26ef06559daaee2f307913c84e925a55262156012b6e212c738866b27
+Published To GitHub: 2026-12-11T22:24:54.083Z
+
+Proved Theorem List:
+  1. p105_semiprime_triangle
+  2. p105_fermat_reconstruction
+  3. p105_prime_square_mod_24
+  4. p105_nine_dvd_ten_pow_sub_one
+  5. p105_master_synthesis
