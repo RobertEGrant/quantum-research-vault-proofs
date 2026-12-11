@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P097
+Title: Two iHarmonic Mean Triangles
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 777a666e3649df4c070f4b9df9f2fafdbc644fc68683cbc8d6b0e169dc7d8312
+Published To GitHub: 2026-12-11T23:01:36.911Z
+
+Proved Theorem List:
+  1. p097_forty_five_norm_doubling
+  2. p097_hex_shell_recurrence
+  3. p097_platonic_euler_characteristic
+  4. p097_conic_hyperbola_invariant
+  5. p097_master_synthesis
