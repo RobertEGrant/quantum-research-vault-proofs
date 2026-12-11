@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P246
+Title: Accurate and Infinite Prime Prediction from Novel Quasi-Prime Analytical Methodology
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: cfb37110cc6064d74610e391ac2fa9c15ad4cd1838601344574a0c4716e64a20
+Published To GitHub: 2026-12-11T22:22:43.031Z
+
+Proved Theorem List:
+  1. p246_semiprime_triangle
+  2. p246_fermat_reconstruction
+  3. p246_prime_square_mod_24
+  4. p246_nine_dvd_ten_pow_sub_one
+  5. p246_master_synthesis
