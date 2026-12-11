@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P154
+Title: Part B – Session B11 Laplace Abscissa, the Nonvanishing Gaussian Multiplier, and the Exact Half-Plane Barrier
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: fc64ba13d9ca7f3033f1db7ab8491e4ef684660b5738b5e794bdfdcdf33e1a1c
+Published To GitHub: 2026-12-11T23:00:24.169Z
+
+Proved Theorem List:
+  1. p154_semiprime_triangle
+  2. p154_fermat_reconstruction
+  3. p154_prime_square_mod_24
+  4. p154_nine_dvd_ten_pow_sub_one
+  5. p154_master_synthesis
