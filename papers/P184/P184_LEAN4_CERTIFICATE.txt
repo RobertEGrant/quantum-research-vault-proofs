@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P184
+Title: The Mod-24 Selection Theorem Prime-Unit Midpoints, Superparticular Rapidity, and the Distinguished Rungs 6, 12 and 18
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: c3e7cee53bfa77140e0e908492c15b1c7569cdd5249f44085cb7169cdbecd2ab
+Published To GitHub: 2026-12-11T22:28:24.814Z
+
+Proved Theorem List:
+  1. p184_semiprime_triangle
+  2. p184_fermat_reconstruction
+  3. p184_prime_square_mod_24
+  4. p184_nine_dvd_ten_pow_sub_one
+  5. p184_master_synthesis
