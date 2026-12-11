@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P215
+Title: Inverse Rapidity Factorization: Semiprime Decomposition via the Alphahedron (5, 12, 13) With Formal Proofs, Scale Invariance to 617 Digits, and Zero-Action Lagrangian Formulation
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 428715eb23a9be55f7a48612027d55d4d162c3d363987fb6648495dbcd470b1e
+Published To GitHub: 2026-12-11T22:18:13.233Z
+
+Proved Theorem List:
+  1. p215_semiprime_triangle
+  2. p215_fermat_reconstruction
+  3. p215_prime_square_mod_24
+  4. p215_nine_dvd_ten_pow_sub_one
+  5. p215_master_synthesis
