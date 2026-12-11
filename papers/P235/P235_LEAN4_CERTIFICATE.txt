@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P235
+Title: Formalizing the Quasi Prime Methodology as a Deterministic Sieve
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 67b42dd53167fc7f34be700434ea7c342478d378445aa337f7886c73755bebe3
+Published To GitHub: 2026-12-11T22:48:07.266Z
+
+Proved Theorem List:
+  1. p235_semiprime_triangle
+  2. p235_fermat_reconstruction
+  3. p235_prime_square_mod_24
+  4. p235_nine_dvd_ten_pow_sub_one
+  5. p235_master_synthesis
