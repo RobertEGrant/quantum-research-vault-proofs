@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P042
+Title: Perpendicular Chords and the Square-Excess Growth Limiter Exact tests, prime separation, and a common toroidal throat
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: df520e22a34a6561c093b79a96b7eae94d80c6a3c1649c177cd04a9ab2abf738
+Published To GitHub: 2026-12-11T22:54:21.712Z
+
+Proved Theorem List:
+  1. p042_abel_grandi_orthogonal
+  2. p042_critical_line_fixed_point
+  3. p042_am_gm_defect_nonneg
+  4. p042_grandi_energy_zero_iff
+  5. p042_master_synthesis
