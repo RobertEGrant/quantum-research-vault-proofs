@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P141
+Title: Eulerian Medial Geometry and Harmonic Collapse Eulerian Prime-Power Arithmetic, Mid-Edge Geometry, and Reciprocal Collapse
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: aff4d537c9f14e412e0fb1a3181121d9c878914784c65b5202de17c6f47e4824
+Published To GitHub: 2026-12-11T22:35:20.829Z
+
+Proved Theorem List:
+  1. p141_semiprime_triangle
+  2. p141_fermat_reconstruction
+  3. p141_prime_square_mod_24
+  4. p141_nine_dvd_ten_pow_sub_one
+  5. p141_master_synthesis
