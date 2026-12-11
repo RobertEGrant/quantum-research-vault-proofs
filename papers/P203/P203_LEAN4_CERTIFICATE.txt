@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P203
+Title: Geometric Signature of the Proton: The Charge Diameter Invariant 168 and Eulerian Collapse to the Fine-Structure Constant
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 46c09bd84721e5909a7710b3405b38e1b8e2bc4ecd5a7c10d3020df9c64c7499
+Published To GitHub: 2026-12-11T22:46:49.148Z
+
+Proved Theorem List:
+  1. p203_lorentz_boost_composition
+  2. p203_energy_momentum_scaling
+  3. p203_chsh_classical_bound
+  4. p203_inverse_square_scaling
+  5. p203_master_synthesis
