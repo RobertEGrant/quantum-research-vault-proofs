@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P145
+Title: Harmonic-Collapse Resonance Dependency and Zeta￾State Exclusion Theorem Paper III: Antiresonance Cannot Float Free of Its Generating HC State Research checkpoint - 23 August 2026
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 43ce3d2e9271830e151fc0cbc2cf7e893bb01e9eb7ac52408ad624fbbef848ca
+Published To GitHub: 2026-12-11T22:34:54.896Z
+
+Proved Theorem List:
+  1. p145_abel_grandi_orthogonal
+  2. p145_critical_line_fixed_point
+  3. p145_am_gm_defect_nonneg
+  4. p145_grandi_energy_zero_iff
+  5. p145_master_synthesis
