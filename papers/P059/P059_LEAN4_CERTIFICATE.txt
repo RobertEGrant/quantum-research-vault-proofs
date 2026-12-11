@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P059
+Title: Bulk–boundary equilibration and the 3/4 bound Research note for
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 7127e693df9fd62b5c87ad4ad9c15d89f5f7f0e3c0415a1441a30336de3a2707
+Published To GitHub: 2026-12-11T23:02:11.828Z
+
+Proved Theorem List:
+  1. p059_abel_grandi_orthogonal
+  2. p059_critical_line_fixed_point
+  3. p059_am_gm_defect_nonneg
+  4. p059_grandi_energy_zero_iff
+  5. p059_master_synthesis
