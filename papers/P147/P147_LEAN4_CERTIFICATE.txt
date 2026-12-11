@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P147
+Title: The HC-Zeta Same-Event Antiresonance Theorem Theorem Paper V: Resonance Provenance, Antiresonance Inheritance, and Reciprocal Equilibrium Research checkpoint - 23 August 2026
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 9a967d5deb183caa34c355a2ce6ce89f1ebf0e40345d8599f3238767433b6a0d
+Published To GitHub: 2026-12-11T22:41:21.631Z
+
+Proved Theorem List:
+  1. p147_abel_grandi_orthogonal
+  2. p147_critical_line_fixed_point
+  3. p147_am_gm_defect_nonneg
+  4. p147_grandi_energy_zero_iff
+  5. p147_master_synthesis
