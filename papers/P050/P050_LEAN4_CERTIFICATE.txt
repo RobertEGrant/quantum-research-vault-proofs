@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P050
+Title: Analytic Continuation of the Geometric Mesh The harmonic series, the gradient field, and the completed Riemann zeta function
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: c4fa643f96ae8fe546b6270412d99c73016742af981d1f08c253bd21c13a3395
+Published To GitHub: 2026-12-11T22:28:52.227Z
+
+Proved Theorem List:
+  1. p050_abel_grandi_orthogonal
+  2. p050_critical_line_fixed_point
+  3. p050_am_gm_defect_nonneg
+  4. p050_grandi_energy_zero_iff
+  5. p050_master_synthesis
