@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P218
+Title: The Grant α Theorem: A Closed-Form Geometric Derivation of the Fine-Structure Constant from Harmonic Collapse, Phi Emergence, and the Real-Valued Imaginary
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: ec2f91154a320a2b3322bd1378a219e2b18da75c7b12a2b6639ed139dead73a1
+Published To GitHub: 2026-12-11T21:53:00.088Z
+
+Proved Theorem List:
+  1. p218_lorentz_boost_composition
+  2. p218_energy_momentum_scaling
+  3. p218_chsh_classical_bound
+  4. p218_inverse_square_scaling
+  5. p218_master_synthesis
