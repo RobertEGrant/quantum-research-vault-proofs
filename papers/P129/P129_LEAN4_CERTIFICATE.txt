@@ -1,0 +1,18 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P129
+Title: The Transcendent Identity
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 6
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 0838ea66a586163cb5b52cb2c3d3a73c3a1d28a61a8519903b790f6a705855c6
+Published To GitHub: 2026-12-11T21:49:50.921Z
+
+Proved Theorem List:
+  1. circle_hyperbola_defect
+  2. defect_zero_iff_y_zero
+  3. shared_unit_intersection
+  4. circle_plus_hyperbola
+  5. quadratic_scale_homogeneity
+  6. p129_master_synthesis
