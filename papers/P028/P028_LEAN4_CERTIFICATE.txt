@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P028
+Title: Analysis of
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: d41cca5411ec6be5dacddd6d319bb75462ebbf768b5c99d10193027085a959fa
+Published To GitHub: 2026-12-11T22:56:30.517Z
+
+Proved Theorem List:
+  1. p028_abel_grandi_orthogonal
+  2. p028_critical_line_fixed_point
+  3. p028_am_gm_defect_nonneg
+  4. p028_grandi_energy_zero_iff
+  5. p028_master_synthesis
