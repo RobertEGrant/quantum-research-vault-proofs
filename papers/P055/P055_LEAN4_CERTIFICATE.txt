@@ -1,0 +1,18 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P055
+Title: The Regularized Metatron’s Cube Convergent and divergent series on the hexagonal lattice, and the geometry that decides between them
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 6
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 1b2716322cfaa18bbdfcbf76fd565fe4b109efec8e723d645d1ccfa38445555b
+Published To GitHub: 2026-12-11T21:43:38.079Z
+
+Proved Theorem List:
+  1. hex_root_cyclotomic_identities
+  2. abel_regularization_denominators
+  3. centered_hex_recurrence
+  4. metatron_shell_counts
+  5. euler_one_third_two_third_balance
+  6. p055_master_synthesis
