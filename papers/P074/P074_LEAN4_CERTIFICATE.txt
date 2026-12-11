@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P074
+Title: Infinite Sums, Products, and the 5:12:13 Triangle
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: a15b8c380ef9693ab91feb27a7fb5e510991130e3a73a8068d5af234776e11a3
+Published To GitHub: 2026-12-11T22:32:00.396Z
+
+Proved Theorem List:
+  1. p074_abel_grandi_orthogonal
+  2. p074_critical_line_fixed_point
+  3. p074_am_gm_defect_nonneg
+  4. p074_grandi_energy_zero_iff
+  5. p074_master_synthesis
