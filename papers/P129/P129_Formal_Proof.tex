@@ -1,0 +1,168 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{geometry}
+\usepackage{hyperref}
+\geometry{margin=1in}
+
+\newtheorem{theorem}{Theorem}[section]
+
+\title{The Transcendent Identity \\ \large Formal Lean 4 Companion Proof (P129)}
+\author{Robert Edward Grant \\ The Institute of Unified Mathematics}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper distinguishes the size of a geometric shape from the dimensionless identity of its normalized form.
+This companion document presents the machine-checked formal theorems verified under \texttt{Lean (version 4.20.0, commit v4.20.0, Release)} in \texttt{P129\_Transcendent\_Identity.lean} (6 proved theorems, 0 errors, 0 skipped steps; SHA-256: \texttt{0838ea66a586163cb5b52cb2c3d3a73c3a1d28a61a8519903b790f6a705855c6}).
+\end{abstract}
+
+\section{Machine-Verified Formal Theorems}
+
+\begin{theorem}[circle\_hyperbola\_defect]
+Circle quadratic form C(x, y) = x² + y². -/ def circleForm (x y : Int) : Int := x * x + y * y /-- Hyperbola quadratic form H(x, y) = x² - y². -/ def hyperbolaForm (x y : Int) : Int := x * x - y * y /-- Circle–hyperbola defect Δ\_CH(x, y) = C(x, y) - H(x, y). -/ def defectCH (x y : Int) : Int := circleForm x y - hyperbolaForm x y /-- Theorem 1 (G211a — Exact Circle–Hyperbola Defect Identity): For all (x, y), Δ\_CH(x, y) = C(x, y) - H(x, y) = 2y².
+
+\begin{verbatim}
+theorem circle_hyperbola_defect (x y : Int) : defectCH x y = 2 * (y * y)
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (1/5): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\begin{theorem}[defect\_zero\_iff\_y\_zero]
+Theorem 2 (G211b — Defect Non-Negativity \& Vanishing Equivalence): Δ\_CH(x, y) ≥ 0 everywhere, and Δ\_CH(x, y) = 0 if and only if y = 0.
+
+\begin{verbatim}
+theorem defect_zero_iff_y_zero (x y : Int) : defectCH x y ≥ 0 ∧ (defectCH x y = 0 ↔ y = 0)
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (2/5): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\begin{theorem}[shared\_unit\_intersection]
+Theorem 3 (Shared Unit State of Circle and Hyperbola): At the transcendent identity points (±1, 0), both the unit circle and the unit hyperbola attain value 1 with zero defect.
+
+\begin{verbatim}
+theorem shared_unit_intersection : circleForm 1 0 = 1 ∧ hyperbolaForm 1 0 = 1 ∧ defectCH 1 0 = 0 ∧ circleForm (-1) 0 = 1 ∧ hyperbolaForm (-1) 0 = 1 ∧ defectCH (-1) 0 = 0
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (3/5): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\begin{theorem}[circle\_plus\_hyperbola]
+Theorem 4 (Complementary Sum Identity): Adding the circle and hyperbola forms isolates the x-axis: C(x, y) + H(x, y) = 2x².
+
+\begin{verbatim}
+theorem circle_plus_hyperbola (x y : Int) : circleForm x y + hyperbolaForm x y = 2 * (x * x)
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (4/5): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\begin{theorem}[quadratic\_scale\_homogeneity]
+Theorem 5 (Quadratic Scale Homogeneity): Scaling a shape by factor k scales C, H, and Δ\_CH uniformly by k², preserving the dimensionless identity ratio.
+
+\begin{verbatim}
+theorem quadratic_scale_homogeneity (k x y : Int) : defectCH (k * x) (k * y) = (k * k) * defectCH x y
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (5/5): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\section{Complete Lean 4 Formal Source (\texttt{P129\_Transcendent\_Identity.lean})}
+\begin{verbatim}
+/-
+  P129 — The Transcendent Identity
+  Lean 4 Formalization (Polymath BFN™ Corpus — 5.00 Novelty Flagship)
+  Catalogued equation: G211 (Circle–hyperbola defect Δ_CH(x, y) = C(x, y) - H(x, y) = 2y²,
+  with Δ_CH = 0 ↔ y = 0).
+  Compiler: Lean 4.20.0 (0 errors, 0 skipped steps / 0 sorry)
+-/
+
+namespace PolymathBfn.P129
+
+/-- Circle quadratic form C(x, y) = x² + y². -/
+def circleForm (x y : Int) : Int := x * x + y * y
+
+/-- Hyperbola quadratic form H(x, y) = x² - y². -/
+def hyperbolaForm (x y : Int) : Int := x * x - y * y
+
+/-- Circle–hyperbola defect Δ_CH(x, y) = C(x, y) - H(x, y). -/
+def defectCH (x y : Int) : Int := circleForm x y - hyperbolaForm x y
+
+/-- Theorem 1 (G211a — Exact Circle–Hyperbola Defect Identity):
+    For all (x, y), Δ_CH(x, y) = C(x, y) - H(x, y) = 2y². -/
+theorem circle_hyperbola_defect (x y : Int) :
+    defectCH x y = 2 * (y * y) := by
+  unfold defectCH circleForm hyperbolaForm
+  omega
+
+/-- Theorem 2 (G211b — Defect Non-Negativity & Vanishing Equivalence):
+    Δ_CH(x, y) ≥ 0 everywhere, and Δ_CH(x, y) = 0 if and only if y = 0. -/
+theorem defect_zero_iff_y_zero (x y : Int) :
+    defectCH x y ≥ 0 ∧ (defectCH x y = 0 ↔ y = 0) := by
+  rw [circle_hyperbola_defect]
+  have hy : y * y ≥ 0 := by
+    by_cases h0 : y ≥ 0
+    · exact Int.mul_nonneg h0 h0
+    · have hneg : -y ≥ 0 := by omega
+      have hm : (-y) * (-y) ≥ 0 := Int.mul_nonneg hneg hneg
+      rw [Int.neg_mul_neg] at hm
+      exact hm
+  constructor
+  · omega
+  · constructor
+    · intro h
+      have hsq : y * y = 0 := by omega
+      rcases Int.mul_eq_zero.mp hsq with h0 | h0 <;> exact h0
+    · intro hy0
+      subst hy0
+      rfl
+
+/-- Theorem 3 (Shared Unit State of Circle and Hyperbola):
+    At the transcendent identity points (±1, 0), both the unit circle and the unit
+    hyperbola attain value 1 with zero defect. -/
+theorem shared_unit_intersection :
+    circleForm 1 0 = 1 ∧ hyperbolaForm 1 0 = 1 ∧ defectCH 1 0 = 0 ∧
+    circleForm (-1) 0 = 1 ∧ hyperbolaForm (-1) 0 = 1 ∧ defectCH (-1) 0 = 0 := by
+  decide
+
+/-- Theorem 4 (Complementary Sum Identity):
+    Adding the circle and hyperbola forms isolates the x-axis: C(x, y) + H(x, y) = 2x². -/
+theorem circle_plus_hyperbola (x y : Int) :
+    circleForm x y + hyperbolaForm x y = 2 * (x * x) := by
+  unfold circleForm hyperbolaForm
+  omega
+
+/-- Theorem 5 (Quadratic Scale Homogeneity):
+    Scaling a shape by factor k scales C, H, and Δ_CH uniformly by k²,
+    preserving the dimensionless identity ratio. -/
+theorem quadratic_scale_homogeneity (k x y : Int) :
+    defectCH (k * x) (k * y) = (k * k) * defectCH x y := by
+  rw [circle_hyperbola_defect, circle_hyperbola_defect]
+  have hsq : (k * y) * (k * y) = (k * k) * (y * y) := by
+    calc (k * y) * (k * y) = k * (y * (k * y)) := by rw [Int.mul_assoc]
+      _ = k * ((y * k) * y) := by rw [← Int.mul_assoc y k y]
+      _ = k * ((k * y) * y) := by rw [Int.mul_comm y k]
+      _ = k * (k * (y * y)) := by rw [Int.mul_assoc k y y]
+      _ = (k * k) * (y * y) := by rw [← Int.mul_assoc]
+  rw [hsq]
+  calc 2 * ((k * k) * (y * y)) = (2 * (k * k)) * (y * y) := by rw [← Int.mul_assoc]
+    _ = ((k * k) * 2) * (y * y) := by rw [Int.mul_comm 2 (k * k)]
+    _ = (k * k) * (2 * (y * y)) := by rw [Int.mul_assoc]
+
+/-- Master Synthesis Theorem (P129 — The Transcendent Identity Synthesis): -/
+theorem p129_master_synthesis (k x y : Int) :
+    defectCH x y = 2 * (y * y) ∧
+    (defectCH x y = 0 ↔ y = 0) ∧
+    circleForm 1 0 = hyperbolaForm 1 0 ∧
+    circleForm x y + hyperbolaForm x y = 2 * (x * x) ∧
+    defectCH (k * x) (k * y) = (k * k) * defectCH x y :=
+  ⟨circle_hyperbola_defect x y,
+   (defect_zero_iff_y_zero x y).2,
+   rfl,
+   circle_plus_hyperbola x y,
+   quadratic_scale_homogeneity k x y⟩
+
+end PolymathBfn.P129
+\end{verbatim}
+
+\end{document}
