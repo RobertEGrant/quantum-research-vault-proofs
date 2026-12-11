@@ -1,0 +1,18 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P113
+Title: The Physics of Self-Recursion Force as Closure-Seeking Recursion, the Force-Triangle Cascade, and Annihilation as the Non-Recursive Principle Part III of The Self-Recursion Principle Companion to The Phenomenology and The Geometry of Self-Recursion
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 6
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: ad88cc35dee53ea208882399a0e310024e7ec73f0577df74cb38cd455fc57191
+Published To GitHub: 2026-12-11T21:57:07.759Z
+
+Proved Theorem List:
+  1. odd_branch_force_triangle
+  2. even_branch_force_triangle
+  3. closure_residue_factorization
+  4. momentum_differential_geometric_mean
+  5. annihilation_non_recursive_limit
+  6. p113_master_synthesis
