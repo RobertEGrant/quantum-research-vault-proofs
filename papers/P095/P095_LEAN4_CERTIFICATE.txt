@@ -1,0 +1,18 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P095
+Title: Alpha–Chi–Omega Geometry of the Integer and Prime Mean Triangles
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 6
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: af97c545e35b53eb45cf7b8b7026a37e30951bd55ff09d3f54d279213c4627a6
+Published To GitHub: 2026-12-11T21:47:53.866Z
+
+Proved Theorem List:
+  1. product_coordinate_fourth_power
+  2. pow4_multiplicative
+  3. concentric_circle_4_3_2
+  4. blue_triangle_circumcircle_and_centroid
+  5. integer_mean_sum_formula
+  6. p095_master_synthesis
