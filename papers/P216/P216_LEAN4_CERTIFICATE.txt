@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P216
+Title: The REG2 Resonator Protocol
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 31d4b568d03679703bd574cc929e4cb13f62f24ed9f00acbb67c5312bab9978d
+Published To GitHub: 2026-12-11T22:22:15.494Z
+
+Proved Theorem List:
+  1. p216_semiprime_triangle
+  2. p216_fermat_reconstruction
+  3. p216_prime_square_mod_24
+  4. p216_nine_dvd_ten_pow_sub_one
+  5. p216_master_synthesis
