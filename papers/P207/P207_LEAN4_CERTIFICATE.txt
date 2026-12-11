@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P207
+Title: The Recursion Ratio: A Unified Classification of Integers by Logarithmic Abundancy
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 58f8d1e897b11c6136936e60c7a568d1147d7123636773a2ef23a8a93eeece2c
+Published To GitHub: 2026-12-11T22:21:48.338Z
+
+Proved Theorem List:
+  1. p207_semiprime_triangle
+  2. p207_fermat_reconstruction
+  3. p207_prime_square_mod_24
+  4. p207_nine_dvd_ten_pow_sub_one
+  5. p207_master_synthesis
