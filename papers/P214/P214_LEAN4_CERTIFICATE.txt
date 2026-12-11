@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P214
+Title: The Harmonic Theory of Primes Primes as Notes, Semiprimes as Chords, and the Musical Architecture of the Number Line in Rapidity Space A Sixth-Dimensional Reading of the Unit Hyperbola
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: c93e5cb926ad28eefec93238d75b937909a20eaed33b146eb1fc1ccf68f35f71
+Published To GitHub: 2026-12-11T22:33:05.713Z
+
+Proved Theorem List:
+  1. p214_semiprime_triangle
+  2. p214_fermat_reconstruction
+  3. p214_prime_square_mod_24
+  4. p214_nine_dvd_ten_pow_sub_one
+  5. p214_master_synthesis
