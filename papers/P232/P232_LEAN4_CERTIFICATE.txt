@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P232
+Title: The Fractal Root of Negative Numbers: A Harmonic Collapse Model of Reality
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: d73f5f396576ca60d8d71e31143a63b33e3cd279f002044ff2c976606f5fe8b3
+Published To GitHub: 2026-12-11T22:35:47.139Z
+
+Proved Theorem List:
+  1. p232_lorentz_boost_composition
+  2. p232_energy_momentum_scaling
+  3. p232_chsh_classical_bound
+  4. p232_inverse_square_scaling
+  5. p232_master_synthesis
