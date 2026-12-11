@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P001
+Title: The Value of 0^0 in Arithmetic and Along a Reciprocal Path
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 716c005e8d6c59ef709f6338dc05c65122c62e44c95e78018b75afe896cb5ef6
+Published To GitHub: 2026-12-11T22:44:41.149Z
+
+Proved Theorem List:
+  1. zero_pow_zero_eq_one
+  2. binomial_zero_consistency
+  3. power_law_zero_exponent
+  4. reciprocal_path_even_phase
+  5. p001_master_synthesis
