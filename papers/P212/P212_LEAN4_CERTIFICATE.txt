@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P212
+Title: Force Triangular Resonance Factorisation: The Factor Resonance Einstein–Grant Jump (FREGJ)
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: fd3dd47dbd9e684efa6344fbcfc1eec5ab2f41ad6c91540986d44a4ffa3ac614
+Published To GitHub: 2026-12-11T22:21:19.078Z
+
+Proved Theorem List:
+  1. p212_semiprime_triangle
+  2. p212_fermat_reconstruction
+  3. p212_prime_square_mod_24
+  4. p212_nine_dvd_ten_pow_sub_one
+  5. p212_master_synthesis
