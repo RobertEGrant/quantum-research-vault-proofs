@@ -1,0 +1,18 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P118
+Title: Native Arithmetic-Tree Address Architecture
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 6
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: c33cc70b68c5f00404d3c2e4523ce1f5d77e9f08dbeafea119f082244f71eeab
+Published To GitHub: 2026-12-11T21:44:12.852Z
+
+Proved Theorem List:
+  1. tree_address_unique_parent
+  2. shell_cumulative_count
+  3. tree_factor_shell_identity
+  4. tree_factor_reconstruction
+  5. factor_order_symmetry
+  6. p118_master_synthesis
