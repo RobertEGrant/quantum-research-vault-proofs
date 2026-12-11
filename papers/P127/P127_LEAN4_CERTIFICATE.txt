@@ -1,0 +1,18 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P127
+Title: The REG–T MerKaBa Factor Geometry Reciprocal Tetrahedral Coordinates on a Hyperboloidal Substrate reflection, throat, and reconstruction
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 6
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 46fb48a7e1b8cf774a54193f34ce6d82bb1b96d11c411cd05883ad7f66752917
+Published To GitHub: 2026-12-11T22:12:05.000Z
+
+Proved Theorem List:
+  1. merkaba_reflection_involution
+  2. merkaba_throat_fixed_point
+  3. hyperboloid_reflection_invariance
+  4. factor_pair_hyperboloid_embedding
+  5. throat_circle_reduction
+  6. p127_master_synthesis
