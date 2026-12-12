@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P064
+Title: The cubic factor and the critical line Square-root counting and parity in the Eisenstein integers Research note for
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 5b5f30543522063dbcaa2db49634159911a59bd330238cc98b08300e212a7a58
+Published To GitHub: 2026-12-12T04:52:07.920Z
+
+Proved Theorem List:
+  1. p064_abel_grandi_orthogonal
+  2. p064_critical_line_fixed_point
+  3. p064_am_gm_defect_nonneg
+  4. p064_grandi_energy_zero_iff
+  5. p064_master_synthesis
