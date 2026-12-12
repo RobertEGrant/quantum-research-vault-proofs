@@ -1,0 +1,18 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P190
+Title: The King’s Return Through Remembrance The Celestial Monomyth, the Wounded Eye, and the Elixir as Anamnesis: A Comparative Framework and Research Program
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 6
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 681e5c0ea4a94a86ee2152eaae78a7c19d95c3a205ca0fafb843a594a248264a
+Published To GitHub: 2026-12-12T03:45:43.390Z
+
+Proved Theorem List:
+  1. monomyth_twelve_cycle
+  2. departure_return_involution
+  3. wounded_eye_horus_anamnesis
+  4. dyadic_restoration_identity
+  5. comparative_role_conservation
+  6. p190_master_synthesis
