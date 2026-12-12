@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P164
+Title: Part B – Session B1 Reciprocal-Band Coordinates: Exact Pair-Space Reformulation of the No-Bursts Theorem
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: d4f9689c3c576d80d8be37572f3cd1728ec37a5594f5686933889788b3634aaf
+Published To GitHub: 2026-12-12T04:55:18.528Z
+
+Proved Theorem List:
+  1. p164_lorentz_boost_composition
+  2. p164_energy_momentum_scaling
+  3. p164_chsh_classical_bound
+  4. p164_inverse_square_scaling
+  5. p164_master_synthesis
