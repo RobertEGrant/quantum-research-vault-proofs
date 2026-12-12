@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P023
+Title: AGZ_Pole_Confinement_Test
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 3e5c7411be6bfe3ebfc711ef33e8de1d9937f3b4e4bf2272c543f437fae093d2
+Published To GitHub: 2026-12-12T03:52:27.294Z
+
+Proved Theorem List:
+  1. p023_abel_grandi_orthogonal
+  2. p023_critical_line_fixed_point
+  3. p023_am_gm_defect_nonneg
+  4. p023_grandi_energy_zero_iff
+  5. p023_master_synthesis
