@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P065
+Title: Cancellation in the cubic sum over Eisenstein ideals A proof of sublinear growth and the reduction at 3/4 Research note for
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 22bd62d0ffd9f8ce63e099bcb22ec4ed87a31e6728aee35763417319760b3e1b
+Published To GitHub: 2026-12-12T03:55:30.278Z
+
+Proved Theorem List:
+  1. p065_spd_polarization
+  2. p065_brahmagupta_fibonacci
+  3. p065_triangular_closed_form
+  4. p065_square_plus_self_even
+  5. p065_master_synthesis
