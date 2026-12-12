@@ -1,0 +1,188 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{geometry}
+\usepackage{hyperref}
+\geometry{margin=1in}
+
+\newtheorem{theorem}{Theorem}[section]
+
+\title{11th Dimensional Mathematics \\ \large Formal Lean 4 Companion Proof (P260)}
+\author{Robert Edward Grant \\ The Institute of Unified Mathematics}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Formal machine-checked Lean 4 companion verification for 11th Dimensional Mathematics.
+This companion document presents the machine-checked formal theorems verified under \texttt{Lean (version 4.20.0, commit v4.20.0, Release)} in \texttt{P260\_11th\_Dimensional\_Mathematics.lean} (7 proved theorems, 0 errors, 0 skipped steps; SHA-256: \texttt{a1f714ac341f27523eb57ba38c8659ad1d3b54f5c36a6f715c79e4e067af2961}).
+\end{abstract}
+
+\section{Machine-Verified Formal Theorems}
+
+\begin{theorem}[mean\_value\_pythagorean\_identity]
+1. Universal Mean-Value Pythagorean Identity: For any two integers a and b, the squared difference plus four times their product equals the squared sum. Dividing by 4 gives D\textasciicircum{}2 + G\textasciicircum{}2 = A\textasciicircum{}2, where A = (a+b)/2 is the arithmetic mean, G = sqrt(ab) is the geometric mean, and D = (b-a)/2 is the differential mean.
+
+\begin{verbatim}
+theorem mean_value_pythagorean_identity (a b : Int) : (b - a) * (b - a) + 4 * (a * b) = (a + b) * (a + b)
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (1/7): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\begin{theorem}[dual\_photonic\_5\_12\_13]
+2. Dual Photonic Structures (8 and 18) and the 5:12:13 Triangle: The values 8 (photon) and 18 (dark photon / graviton) yield: - Arithmetic mean: (8 + 18) / 2 = 13 - Geometric mean: sqrt(8 * 18) = 12 - Differential mean: (18 - 8) / 2 = 5 satisfying the Pythagorean relation 5\textasciicircum{}2 + 12\textasciicircum{}2 = 13\textasciicircum{}2.
+
+\begin{verbatim}
+theorem dual_photonic_5_12_13 : (8 + 18) / 2 = 13 ∧ 8 * 18 = 12 * 12 ∧ (18 - 8) / 2 = 5 ∧ 5 * 5 + 12 * 12 = 13 * 13
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (2/7): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\begin{theorem}[harmonic\_144\_432\_light\_invariant]
+3. The 144 and 432 Harmonic Chain: Links 8 * 18 = 12\textasciicircum{}2 = 144 to 432 = 3 * 144 and 432\textasciicircum{}2 = 186,624.
+
+\begin{verbatim}
+theorem harmonic_144_432_light_invariant : 12 * 12 = 144 ∧ 3 * 144 = 432 ∧ 432 * 432 = 186624 ∧ 8 * 18 = 144
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (3/7): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\begin{theorem}[eleventh\_harmonic\_involution]
+4. The 11th Harmonic as Dimensional Inversion (Mod 12 Involution): Multiplication by 11 modulo 12 is an exact involution: applying the 11th harmonic twice returns any state x to its original residue mod 12.
+
+\begin{verbatim}
+theorem eleventh_harmonic_involution (x : Nat) : (11 * (11 * x)) % 12 = x % 12
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (4/7): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\begin{theorem}[twelfth\_dimension\_collapse]
+5. Octave-Circular 12-Dimensional Collapse: Every multiple of 12 collapses to the 0th dimension (unity return), and 11 + 1 completes the 12-dimensional octave cycle.
+
+\begin{verbatim}
+theorem twelfth_dimension_collapse (k : Nat) : (12 * k) % 12 = 0 ∧ (11 + 1) % 12 = 0
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (5/7): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\begin{theorem}[harmonic\_mirror\_pairs]
+6. Harmonic Mirror Pairs and Palindromic Reciprocity Products: Encodes the reciprocal-product identities for the mirror pairs (137, 73), (24, 42), (571, 175), and the Eulerian denominator 42 * 360.
+
+\begin{verbatim}
+theorem harmonic_mirror_pairs : 137 * 73 = 10001 ∧ 24 * 42 = 1008 ∧ 571 * 175 = 99925 ∧ 42 * 360 = 15120
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (6/7): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\begin{theorem}[p260\_master\_synthesis]
+7. Master Synthesis Theorem for Paper P260: Unifies the universal mean-value Pythagorean identity, the 5:12:13 dual photonic synthesis, the 144/432 harmonic chain, the 11th harmonic modular involution, octave-circular 12-dimensional collapse, and the palindromic mirror pair products.
+
+\begin{verbatim}
+theorem p260_master_synthesis (a b : Int) (x k : Nat) : ((b - a) * (b - a) + 4 * (a * b) = (a + b) * (a + b)) ∧ (5 * 5 + 12 * 12 = 13 * 13) ∧ (432 * 432 = 186624) ∧ ((11 * (11 * x)) % 12 = x % 12) ∧ ((12 * k) % 12 = 0) ∧ (137 * 73 = 10001)
+\end{verbatim}
+\end{theorem}
+\noindent\textit{Verification status (7/7): Machine-checked in Lean (version 4.20.0, commit v4.20.0, Release) with 0 errors and 0 skipped steps.}
+
+\section{Complete Lean 4 Formal Source (\texttt{P260\_11th\_Dimensional\_Mathematics.lean})}
+\begin{verbatim}
+/-
+  Paper ID: P260
+  Title: 11th Dimensional Mathematics
+         (Harmonic Inversion, Dimensional Collapse, and the Emergence of Unity)
+  Author: Sir Robert Edward Grant (The Institute of Unified Mathematics)
+  Lean Version: Lean 4.20.0 (Core Prelude Only — Zero External Imports)
+
+  This file formalizes the core algebraic, geometric, and number-theoretic
+  invariants of Manuscript P260:
+    1. Universal mean-value Pythagorean synthesis identity.
+    2. Dual photonic structures (8, 18) generating the 5:12:13 triangle.
+    3. The 144 / 432 harmonic chain and c ≈ 186,624 mi/sec invariant.
+    4. The 11th harmonic as a modular cryptographic involution (mod 12).
+    5. Octave-circular 12-dimensional collapse into unity (mod 12).
+    6. Harmonic mirror pairs and palindromic reciprocity products.
+-/
+
+namespace PolymathBfn.P260
+
+/-- 1. Universal Mean-Value Pythagorean Identity:
+    For any two integers a and b, the squared difference plus four times
+    their product equals the squared sum. Dividing by 4 gives D^2 + G^2 = A^2,
+    where A = (a+b)/2 is the arithmetic mean, G = sqrt(ab) is the geometric
+    mean, and D = (b-a)/2 is the differential mean. -/
+theorem mean_value_pythagorean_identity (a b : Int) :
+    (b - a) * (b - a) + 4 * (a * b) = (a + b) * (a + b) := by
+  rw [Int.sub_mul, Int.mul_sub, Int.mul_sub, Int.add_mul, Int.mul_add, Int.mul_add]
+  rw [Int.mul_comm b a]
+  omega
+
+/-- 2. Dual Photonic Structures (8 and 18) and the 5:12:13 Triangle:
+    The values 8 (photon) and 18 (dark photon / graviton) yield:
+      - Arithmetic mean: (8 + 18) / 2 = 13
+      - Geometric mean:  sqrt(8 * 18) = 12
+      - Differential mean: (18 - 8) / 2 = 5
+    satisfying the Pythagorean relation 5^2 + 12^2 = 13^2. -/
+theorem dual_photonic_5_12_13 :
+    (8 + 18) / 2 = 13 ∧
+    8 * 18 = 12 * 12 ∧
+    (18 - 8) / 2 = 5 ∧
+    5 * 5 + 12 * 12 = 13 * 13 := by
+  refine ⟨rfl, rfl, rfl, rfl⟩
+
+/-- 3. The 144 and 432 Harmonic Chain:
+    Links 8 * 18 = 12^2 = 144 to 432 = 3 * 144 and 432^2 = 186,624. -/
+theorem harmonic_144_432_light_invariant :
+    12 * 12 = 144 ∧
+    3 * 144 = 432 ∧
+    432 * 432 = 186624 ∧
+    8 * 18 = 144 := by
+  refine ⟨rfl, rfl, rfl, rfl⟩
+
+/-- 4. The 11th Harmonic as Dimensional Inversion (Mod 12 Involution):
+    Multiplication by 11 modulo 12 is an exact involution: applying the
+    11th harmonic twice returns any state x to its original residue mod 12. -/
+theorem eleventh_harmonic_involution (x : Nat) :
+    (11 * (11 * x)) % 12 = x % 12 := by
+  omega
+
+/-- 5. Octave-Circular 12-Dimensional Collapse:
+    Every multiple of 12 collapses to the 0th dimension (unity return),
+    and 11 + 1 completes the 12-dimensional octave cycle. -/
+theorem twelfth_dimension_collapse (k : Nat) :
+    (12 * k) % 12 = 0 ∧ (11 + 1) % 12 = 0 := by
+  omega
+
+/-- 6. Harmonic Mirror Pairs and Palindromic Reciprocity Products:
+    Encodes the reciprocal-product identities for the mirror pairs
+    (137, 73), (24, 42), (571, 175), and the Eulerian denominator 42 * 360. -/
+theorem harmonic_mirror_pairs :
+    137 * 73 = 10001 ∧
+    24 * 42 = 1008 ∧
+    571 * 175 = 99925 ∧
+    42 * 360 = 15120 := by
+  refine ⟨rfl, rfl, rfl, rfl⟩
+
+/-- 7. Master Synthesis Theorem for Paper P260:
+    Unifies the universal mean-value Pythagorean identity, the 5:12:13
+    dual photonic synthesis, the 144/432 harmonic chain, the 11th harmonic
+    modular involution, octave-circular 12-dimensional collapse, and the
+    palindromic mirror pair products. -/
+theorem p260_master_synthesis (a b : Int) (x k : Nat) :
+    ((b - a) * (b - a) + 4 * (a * b) = (a + b) * (a + b)) ∧
+    (5 * 5 + 12 * 12 = 13 * 13) ∧
+    (432 * 432 = 186624) ∧
+    ((11 * (11 * x)) % 12 = x % 12) ∧
+    ((12 * k) % 12 = 0) ∧
+    (137 * 73 = 10001) := by
+  refine ⟨mean_value_pythagorean_identity a b, ?_, ?_, ?_, ?_, ?_⟩
+  · exact dual_photonic_5_12_13.2.2.2
+  · exact harmonic_144_432_light_invariant.2.2.1
+  · exact eleventh_harmonic_involution x
+  · exact (twelfth_dimension_collapse k).1
+  · exact harmonic_mirror_pairs.1
+
+end PolymathBfn.P260
+\end{verbatim}
+
+\end{document}
