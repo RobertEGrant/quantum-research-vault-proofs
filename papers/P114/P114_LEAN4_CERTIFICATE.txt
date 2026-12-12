@@ -1,0 +1,18 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P114
+Title: The Great Taurus Cipher Hypothesis Leonardo da Vinci, Mamluk Egypt, Giza, and the Hermetic Preservation of Antediluvian Knowledge A theory paper and evidentiary inventory
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 6
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 007cbadfd5a0f402e3397b08483f822f02ddfd73e063c037bda87a7b3f96efd5
+Published To GitHub: 2026-12-12T03:49:04.034Z
+
+Proved Theorem List:
+  1. shift_cipher_invertible
+  2. mirror_substitution_involution
+  3. giza_seked_perimeter_ratio
+  4. precessional_taurus_cycle
+  5. evidentiary_inventory_monotonicity
+  6. p114_master_synthesis
