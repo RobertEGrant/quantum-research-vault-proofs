@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P061
+Title: Extending the Eisenstein norm estimate and reducing to split primes Research note for
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 4dd8938ba13eb2bce40b43ad557fe7ec93c0eaa47b01a045a4d87618d7bbfb0b
+Published To GitHub: 2026-12-12T04:04:23.888Z
+
+Proved Theorem List:
+  1. p061_semiprime_triangle
+  2. p061_fermat_reconstruction
+  3. p061_prime_square_mod_24
+  4. p061_nine_dvd_ten_pow_sub_one
+  5. p061_master_synthesis
