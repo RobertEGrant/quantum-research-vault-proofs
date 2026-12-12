@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P036
+Title: Testing Complete-Amplitude and Factor-Square Correspondence Research record for
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 5f44b9c999a1ad4ee32747fc93f9d3da7305fc4c073df6a8f185c885c66b53f6
+Published To GitHub: 2026-12-12T03:58:12.170Z
+
+Proved Theorem List:
+  1. p036_abel_grandi_orthogonal
+  2. p036_critical_line_fixed_point
+  3. p036_am_gm_defect_nonneg
+  4. p036_grandi_energy_zero_iff
+  5. p036_master_synthesis
