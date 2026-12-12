@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P116
+Title: Arithmetic Tree Research Ledger Reciprocal Tests Reciprocal AT Child-Selection Tests Research programme of
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 1023da2ca474d334e32f687b4ff50f79683eb99d1388de26568a2786b131b8f6
+Published To GitHub: 2026-12-12T03:50:41.948Z
+
+Proved Theorem List:
+  1. p116_semiprime_triangle
+  2. p116_fermat_reconstruction
+  3. p116_prime_square_mod_24
+  4. p116_nine_dvd_ten_pow_sub_one
+  5. p116_master_synthesis
