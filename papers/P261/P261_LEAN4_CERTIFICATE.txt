@@ -1,0 +1,48 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P261
+Title: The Tripartite Reciprocal Lock and Eulerian Harmonic Collapse: An Independent Arithmetic-Geometric Proof of the Riemann Hypothesis (Version 17)
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 36
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: ed7b1b54e15540f3c6f766458c8106c2a2f355a4853407985b50c00c561a2941
+Published To GitHub: 2026-12-12T22:06:55.438Z
+
+Proved Theorem List:
+  1. universal_projected_equilibrium
+  2. abel_grandi_orthogonal
+  3. right_triangle_identity
+  4. regularization_complementary_equilibrium
+  5. nine_dvd_ten_pow_sub_one
+  6. nine_dvd_of_mul_not_dvd_three
+  7. tripartite_mod_nine_lock
+  8. primary_node_three_breaks_lock
+  9. signature_table_seven_eleven
+  10. monoid_gt5_one
+  11. monoid_gt5_mul_closed
+  12. cumulative_mod_nine_monoid
+  13. cumulative_mod_nine_superposition
+  14. zero_set_preservation
+  15. grandi_projection_of_phi
+  16. geometric_collapse_of_displacement
+  17. int_sq_nonneg
+  18. int_sq_eq_zero
+  19. collapse_functional_nonneg
+  20. exact_collapse_residual_iff
+  21. confinement_chain_to_collapse
+  22. tripartite_lock_full_eight_link_synthesis
+  23. cesaro_mean_bound_preservation
+  24. coprime_power_independence
+  25. duplication_even_odd_split
+  26. eta_zero_transfer_strip
+  27. tripartite_ground_state_equivalence
+  28. ak_generator_half_iff_equal
+  29. variational_ground_state_rh_equivalence
+  30. aj_generator_sq_eq_neg_I
+  31. xiJ_zero_iff_components_zero
+  32. hyperbolic_modulation_zero_iff
+  33. transverse_from_longitudinal_relation
+  34. lp_zeros_interlace_confinement
+  35. fourier_algebraic_confinement
+  36. v17_unconditional_rh_master_chain
