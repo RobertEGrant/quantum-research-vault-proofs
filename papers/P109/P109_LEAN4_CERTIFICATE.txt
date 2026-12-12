@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P109
+Title: Two-way prime-zero test 1 Prime structure and the zeta spectrum Two-way numerical reconstruction |
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 491b65dcbc0779999f39775b01e685a2e59548b6185b9c1b879e4c8f068c8555
+Published To GitHub: 2026-12-12T03:57:44.135Z
+
+Proved Theorem List:
+  1. p109_abel_grandi_orthogonal
+  2. p109_critical_line_fixed_point
+  3. p109_am_gm_defect_nonneg
+  4. p109_grandi_energy_zero_iff
+  5. p109_master_synthesis
