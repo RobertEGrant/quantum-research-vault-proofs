@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P014
+Title: AGZ: Local Channel Calculation Research working note An Explicit Reciprocal Test Pair: Where Its AM–GM Defect Appears
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: dbae632eaa31815dbceece72181799b1729cdda28d5e49194e4a94b7fdffcdb1
+Published To GitHub: 2026-12-12T03:51:54.616Z
+
+Proved Theorem List:
+  1. p014_abel_grandi_orthogonal
+  2. p014_critical_line_fixed_point
+  3. p014_am_gm_defect_nonneg
+  4. p014_grandi_energy_zero_iff
+  5. p014_master_synthesis
