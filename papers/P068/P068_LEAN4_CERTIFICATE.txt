@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P068
+Title: Fixed characters in the balanced cubic prime-row mean Integer norms, coprime columns and a six-character test Research note for
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 194894f85076247d3d8f3b236e6f28373f35f0361ede21128ceca1ef8965d0f5
+Published To GitHub: 2026-12-12T04:00:28.059Z
+
+Proved Theorem List:
+  1. p068_semiprime_triangle
+  2. p068_fermat_reconstruction
+  3. p068_prime_square_mod_24
+  4. p068_nine_dvd_ten_pow_sub_one
+  5. p068_master_synthesis
