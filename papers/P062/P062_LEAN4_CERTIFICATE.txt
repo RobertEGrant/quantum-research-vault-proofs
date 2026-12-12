@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P062
+Title: Positive excursions and squarefree parts of Eisenstein norms Research note for
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: c6b0f98aed6869079a66aa3c4c07c7cc4b8e21972726e8c1d87d675b4cc620f8
+Published To GitHub: 2026-12-12T03:54:57.063Z
+
+Proved Theorem List:
+  1. p062_forty_five_norm_doubling
+  2. p062_hex_shell_recurrence
+  3. p062_platonic_euler_characteristic
+  4. p062_conic_hyperbola_invariant
+  5. p062_master_synthesis
