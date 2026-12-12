@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P009
+Title: Orion Architect discussion paper Revised 27 November 2026 The hyperbola throat and the real parts of the zeta zeros A proof analysis of
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 3e64e8877327a04aa7a04481b5cd8dc3a5dc8c0996a1af7b44680175e89f86ad
+Published To GitHub: 2026-12-12T04:50:51.824Z
+
+Proved Theorem List:
+  1. p009_abel_grandi_orthogonal
+  2. p009_critical_line_fixed_point
+  3. p009_am_gm_defect_nonneg
+  4. p009_grandi_energy_zero_iff
+  5. p009_master_synthesis
