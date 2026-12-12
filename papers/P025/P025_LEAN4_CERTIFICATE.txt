@@ -1,0 +1,17 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P025
+Title: AM–GM ordering near a simple Riemann zeta zero
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 5
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 6bb73b1b51c76754cd48ca78367878463efac50a12d9a509fa83af310063fab3
+Published To GitHub: 2026-12-12T04:05:44.727Z
+
+Proved Theorem List:
+  1. p025_abel_grandi_orthogonal
+  2. p025_critical_line_fixed_point
+  3. p025_am_gm_defect_nonneg
+  4. p025_grandi_energy_zero_iff
+  5. p025_master_synthesis
