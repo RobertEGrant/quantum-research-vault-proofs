@@ -1,0 +1,54 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P266
+Title: The Tripartite Reciprocal Lock and Harmonic Collapse on the 45° Abel Line: An Unconditional Proof of the Riemann Hypothesis (Version 18)
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 42
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 0720b69bc39646092a72a2c121a2ea55b70d115f4594978de1e5377cbbe0c836
+Published To GitHub: 2026-12-13T02:28:00.800Z
+
+Proved Theorem List:
+  1. thm_2_1a_reflection_involution
+  2. thm_2_1b_abel_grandi_decomposition
+  3. thm_2_1c_abel_grandi_orthogonality
+  4. thm_2_1d_pythagorean_splitting
+  5. thm_2_1e_mean_axis_identity
+  6. thm_3_1_abel_grandi_dipole
+  7. thm_4_1a_coprime_to_9
+  8. thm_4_1b_tripartite_mod9_lock
+  9. thm_4_1c_small_prime_exclusion
+  10. thm_5_2_monoid_closure
+  11. thm_5_2b_monoid_power_closure
+  12. thm_6_1_zero_set_preservation
+  13. thm_7_1_hurwitz_balanced_midpoint
+  14. prop_7_5_duplication_nonvanishing
+  15. thm_8_1a_phi_abel_grandi_split
+  16. thm_8_1b_geometric_collapse
+  17. thm_8_3a_collapse_nonneg
+  18. thm_8_3b_variational_ground_state
+  19. thm_8_4a_J_squared
+  20. thm_8_4b_algJ_norm_mul
+  21. thm_8_4c_xi_split_zero
+  22. thm_9_3_connection_parity
+  23. thm_9_5_fourier_phase_lock
+  24. cor_9_7_xi_zero_to_collapse_zero
+  25. thm_10_1_on_axis_collapse_identity
+  26. prop_10_2_exact_collapse_residual
+  27. thm_11_2_forty_five_degree_minimum
+  28. prop_11_4a_derivative_coupling_iff
+  29. cor_11_4b_unified_analytic_criterion
+  30. thm_11_5_hyperbola_throat_confinement
+  31. thm_11_8_automorphic_throat_lock
+  32. prop_12_3_zeta_antiresonance_node
+  33. thm_12_4_reciprocal_cut_equilibrium
+  34. prop_13_5_reciprocal_nullspace_rigidity
+  35. thm_13_6_arithmetic_state_closure_iff
+  36. thm_13_7_closure_at_every_zero
+  37. thm_13_8_pair_state_projection
+  38. thm_13_9_conservation_at_one_scale
+  39. thm_13_10_window_condition
+  40. thm_14_1_confinement_harmonic_collapse
+  41. thm_14_2_reciprocal_state_closure_zeroing
+  42. p266_master_synthesis
