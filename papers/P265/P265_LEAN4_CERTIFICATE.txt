@@ -1,0 +1,77 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P265
+Title: Twelve Equilibria and the Tripartite Lock: An Independent Proof of the Riemann Hypothesis (Version 56)
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 65
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: bfee9cdb99d85becc85d8756f765e965807e146bee346b70c1eeb59508f24fcf
+Published To GitHub: 2026-12-13T01:35:26.476Z
+
+Proved Theorem List:
+  1. int_sq_nonneg
+  2. int_sq_eq_zero_iff
+  3. int_sum_two_sq_eq_zero
+  4. int_sum_three_sq_eq_zero
+  5. thm_F1_mean_axis_pythagorean
+  6. thm_F1b_chord_perpendicular_abel
+  7. thm_F2_hyperbola_throat_iff
+  8. prop_F2a_throat_lower_bound
+  9. prop_F9_am_gm_diagonal_coincidence
+  10. thm_10_1_strict_minimum_diagonal
+  11. thm_A4_1_hyperbolic_reciprocal_product
+  12. cor_A4_2_coincidence_conditions
+  13. thm_A4_5_exact_factor_reconstruction
+  14. thm_A2_1_square_area_perimeter_equilibrium
+  15. thm_A2_4_centered_square_balance
+  16. thm_A2_5_unique_symmetric_area_perimeter
+  17. thm_A3_1_unique_equidistance_axis
+  18. thm_E3_5_dimensional_crossover_ladder
+  19. prop_E3_6_grant_volume_cubic
+  20. thm_A9_1_torus_hyperboloid_correspondence
+  21. thm_22_7_coupled_radius_dimension_ladder
+  22. thm_F5_derivative_coupling_esi_equivalence
+  23. thm_F5_converse_rh_implies_esi
+  24. thm_F5_rh_iff_esi
+  25. thm_F4_twin_prime_product_identity
+  26. thm_F4_twin_prime_36_resonance
+  27. thm_F6_local_transverse_band_width
+  28. thm_F7a_subpower_confinement
+  29. thm_F18_hyperbola_throat_confinement
+  30. thm_A17_1_and_12_4_computational_certificates
+  31. thm_V2_1_universal_projected_equilibrium
+  32. thm_V3_1_regularization_dipole
+  33. ten_pow_mod_nine
+  34. thm_V4_1_tripartite_mod9_lock
+  35. thm_V5_2_monoid_M5_closure_and_mod9
+  36. thm_V6_1_zero_set_preservation
+  37. thm_V8_1_geometric_collapse_displacement
+  38. thm_V8_3_variational_ground_state
+  39. thm_V10_1_on_axis_tripartite_collapse
+  40. thm_V8_4_algebraic_fourier_confinement
+  41. cor_V9_7_coupling_closure
+  42. cor_V11_4b_unified_analytic_criterion
+  43. prop_E2_1_reciprocal_algebra_J_sq
+  44. prop_E2_1_norm_multiplicative
+  45. thm_A16_1_complete_response_equilibrium
+  46. prop_A11_1_internal_state_rigidity
+  47. thm_E7_4_reciprocal_cut_equilibrium
+  48. prop_E14_1_reciprocal_nullspace_rigidity
+  49. thm_E14_2_asc_iff_rh
+  50. thm_E14_3_pair_state_projection
+  51. thm_V14_2_reciprocal_state_closure_harmonic_zeroing
+  52. thm_E10_1_coprime_six_grid_mod24
+  53. thm_E10_1b_mod24_mirror_pairs
+  54. thm_E2_5_critical_reflection_involution
+  55. prop_24_6_exact_two_vector_cancellation
+  56. thm_E7_9_squared_kernel_positivity
+  57. thm_A8_4_am_gm_confinement
+  58. thm_A11_20_component_separation_iff_rh
+  59. thm_A17_3_coefficient_nonnegativity
+  60. thm_E15_1_off_axis_positive_error
+  61. thm_R3_R4_signed_weil_positivity
+  62. thm_R1_one_component_suffices
+  63. thm_R5_reduction_matrix_transfer
+  64. thm_R6_twelve_equilibria_balance
+  65. p265_master_synthesis
