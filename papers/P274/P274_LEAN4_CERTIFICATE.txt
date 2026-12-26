@@ -1,0 +1,30 @@
+QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
+Paper ID: P274
+Title: The Phenomenology of Time Revised
+Author: Robert Edward Grant (The Institute for Unified Mathematics)
+Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
+Proved Theorems: 18
+Skipped Steps (sorry): 0
+Open Gaps: 0
+SHA-256 Digest: 9eba9e348f6dea9bee6eff4082c5b7f5d0a1de4d67c3ef95d58f785a297e7e56
+Published To GitHub: 2026-12-26T00:54:33.393Z
+
+Proved Theorem List:
+  1. polar_J_mul
+  2. polar_J_sq
+  3. polar_mul_assoc
+  4. polar_scalar_hom
+  5. recip_C_involutive
+  6. recip_mul_C_eq_J
+  7. fixed_product_hyperbola
+  8. benchmark_31_61
+  9. midpoint_product_preservation
+  10. contrast_squaring_identities
+  11. metallic_radical_progression
+  12. even_metallic_quadratic
+  13. golden_ratio_cubic_eq_delta4
+  14. decimal_reciprocal_uniqueness
+  15. sqrt10_non_integer
+  16. opposite_polarity_pairing
+  17. opposite_polarity_scale_covariance
+  18. p274_master_synthesis
